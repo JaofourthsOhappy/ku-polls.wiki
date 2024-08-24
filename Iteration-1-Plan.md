@@ -12,5 +12,5 @@ The administrator has the ability to add or modify poll questions and choices.
 # Milestone
 Application displays a list of active polls and allows voting on each poll.
 The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
-Task
+# Task
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/JaofourthsOhappy/projects/3/views/1).
