@@ -3,4 +3,4 @@ Project documentation for KU polls web application project.
 * [Requirements](https://github.com/JaofourthsOhappy/ku-polls/wiki/Requirements)
 * [Project Plan](https://github.com/JaofourthsOhappy/ku-polls/wiki/Project--Plan)
 
-* [Iteration 1 Plan]
+* [Iteration 1 Plan](https://github.com/JaofourthsOhappy/ku-polls/wiki/Iteration-1-Plan)
