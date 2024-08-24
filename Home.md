@@ -1,1 +1,4 @@
-Welcome to the ku-polls wiki!
+Project documentation for KU polls web application project.
+* [Vision Statement](https://github.com/JaofourthsOhappy/ku-polls/wiki/Vision-and-Scope)
+* [Requirements](https://github.com/JaofourthsOhappy/ku-polls/wiki/Requirements)
+* [Project Plan](https://github.com/JaofourthsOhappy/ku-polls/wiki/Project--Plan)
