@@ -1,0 +1,10 @@
+## ku-polls domain model
+<img width="764" alt="Screenshot 2567-08-28 at 23 49 52" src="https://github.com/user-attachments/assets/2d842151-7075-4457-a38f-bfcd5949434f">
+
+
+It shows the overall domain model of this project, There are 3 main entities which are:
+
+* Question: This represents a poll question that users can vote on. It has attributes like question_text, pub_date, end_date etc. It has methods to check if the question is published, closed for voting etc. <br>
+* Choice: This represents a choice or option that users can vote for in a poll question. It is related to a Question and has attributes like choice_text. It tracks the votes received via the related Vote model. <br>
+* Vote: This represents a vote cast by a user for a particular Choice. It captures the user and choice related to the vote.
+
