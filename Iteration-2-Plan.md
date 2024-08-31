@@ -19,4 +19,4 @@ A workable web app that displays poll questions and allows visitors to select a 
 * Apply unit tests to the code.
 
 ## Task
-All tasks were recorded on the [[Project Board for Iteration 2](https://github.com/users/JaofourthsOhappy/projects/3/views/16)
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/JaofourthsOhappy/projects/3/views/16)
