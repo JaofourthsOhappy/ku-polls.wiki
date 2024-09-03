@@ -1,5 +1,16 @@
-## ku-polls domain model
+## ku-polls 
+## domain model Iteration 1
+<img width="764" alt="Screenshot 2567-08-28 at 23 49 52" src="https://github.com/user-attachments/assets/6faf5ff1-3192-4216-a3ba-57dd118e06ee">
+
+
+## domain model Iteration 3
 <img width="840" alt="Screenshot 2567-09-03 at 14 04 14" src="https://github.com/user-attachments/assets/15bbcb86-55b8-438b-8146-eaac22af447b">
+
+```
+def votes(choice: Choice) -> int:
+        """Return the total number of votes for a choice."""
+        return Vote.objects.filter(choice=self).count()
+```
 
 
 
