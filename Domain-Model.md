@@ -1,4 +1,4 @@
-## ku-polls 
+
 ## domain model Iteration 1
 <img width="764" alt="Screenshot 2567-08-28 at 23 49 52" src="https://github.com/user-attachments/assets/6faf5ff1-3192-4216-a3ba-57dd118e06ee">
 
