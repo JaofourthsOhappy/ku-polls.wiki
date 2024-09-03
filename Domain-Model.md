@@ -8,3 +8,8 @@ It shows the overall domain model of this project, There are 3 main entities whi
 * Choice: This represents a choice or option that users can vote for in a poll question. It is related to a Question and has attributes like choice_text. It tracks the votes received via the related Vote model. <br>
 * Vote: This represents a vote cast by a user for a particular Choice. It captures the user and choice related to the vote.
 
+## Relationships
+1. Question to Choice: Each Question can present several Choices, forming a one-to-many relationship.
+2. Choice's Link to Question: Every Choice is tied to just one Question.
+3. Vote: A Vote connects a User to a Choice, indicating their selection.
+4. User: Users can cast multiple Votes for different Choices across various Questions
